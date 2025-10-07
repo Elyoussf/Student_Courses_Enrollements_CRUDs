@@ -1,0 +1,6 @@
+id,name,email,age,gender,department,admission_date
+1,Hamza El-Youssfi,hamza.elyoussfi@inpt.ac.ma,22,Male,Computer Science,2022-09-12
+2,Sara Benali,sara.benali@inpt.ac.ma,21,Female,Data Science,2023-02-10
+3,Youssef Amrani,youssef.amrani@inpt.ac.ma,23,Male,Networks,2021-10-05
+4,Lina Zahra,lina.zahra@inpt.ac.ma,20,Female,Software Engineering,2023-09-17
+5,Omar Lahlou,omar.lahlou@inpt.ac.ma,24,Male,AI Engineering,2020-09-14

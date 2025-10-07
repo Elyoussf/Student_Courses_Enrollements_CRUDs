@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<enrollments><student id="1" name="Hamza El-Youssfi"><course id="C001" name="Data Structures" grade="A" /><course id="C002" name="Algorithms" grade="B+" /></student><student id="2" name="Sara Benali"><course id="C003" name="Machine Learning" grade="A+" /></student><student id="3" name="Youssef Amrani"><course id="C005" name="Networking Basics" grade="A-" /></student></enrollments>
